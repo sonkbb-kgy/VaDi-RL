@@ -1,0 +1,16 @@
+[project]
+name = "vadi-rl"
+version = "1.0.0"
+description = "VaDi-RL: Valid-Action Discrete-Diffusion Reinforcement Learning for multi-UAV MEC networks"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.5.0",
+    "numpy>=1.26.4",
+    "matplotlib>=3.9.0",
+    "scipy>=1.14.0",
+]
+
+[project.urls]
+Repository = "https://github.com/sonkbb-kgy/VaDi-RL"

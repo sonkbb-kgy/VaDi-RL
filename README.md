@@ -16,6 +16,7 @@ Official PyTorch implementation of **Valid-Action Discrete-Diffusion Reinforceme
 - `run_suite.py`: Multi-seed and multi-method runner.
 - `eval_bs_load_sweep.py`: BS background load sweep (70% to 95%) without retraining.
 - `eval_scalability.py`: Scalability evaluation across larger UAV and IoT device counts using trained VaDi-RL checkpoints.
+- `analyze_results.py`: Two-way bootstrap 95% confidence intervals and Holm-adjusted bootstrap and Welch's t-test comparisons.
 - `plot_results.py`: Diagnostic and summary plotting utilities.
 - `third_party/`: Unmodified diffusion module from AGOD used by `agents/d2sac_agent.py` (see `third_party/README.md`).
 
@@ -68,6 +69,14 @@ python eval_scalability.py --protocol configs/protocol.json --checkpoint-root re
 ```
 
 Supported scenarios: `scale_3_12`, `scale_3_24`, `scale_3_36`, `scale_6_12`, `scale_9_12`.
+
+### 7. Statistical Analysis
+
+Compute two-way bootstrap 95% confidence intervals and Holm-adjusted pairwise tests from completed test results:
+
+```bash
+python analyze_results.py --protocol configs/protocol.json --result-root results --scenario nominal
+```
 
 ## License
 
